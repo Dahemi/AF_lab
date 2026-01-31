@@ -1,3 +1,4 @@
+import java.util.InputMismatchException;
 import java.util.Scanner;
 
 /**
@@ -166,7 +167,7 @@ public class TicTacToe {
                         System.out.println("Invalid move! That position is already occupied.");
                     }
                 }
-            } catch (Exception e) {
+            } catch (InputMismatchException e) {
                 System.out.println("Invalid input! Please enter numbers only.");
                 scanner.nextLine(); // Clear the invalid input
             }
